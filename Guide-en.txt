@@ -1,0 +1,92 @@
+Interactive Telescope Tutorial — Operating Guide
+Hunan University Qingqing Astronomy Club | Sky-Watcher 150/750 dual-speed Newtonian · modified EQ3D · OnStep
+
+GETTING STARTED
+Extract the complete folder and open index.html in desktop Chrome or Edge with WebGL enabled. The tutorial works offline and needs no installation or server. It contains 16 lessons.
+
+Guided mode automatically performs the lesson steps. Click any step in the right-hand panel to begin there. The app prepares the required simulated assembly and adjustment state. Manual and Check modes follow the steps in order. The Highlights control toggles colored cues. Parts remain draggable when highlights are off.
+
+Auto camera is on by default. Choose Free view to keep your chosen angle. Moving the view manually interrupts the automatic camera. Locate part returns the camera to the operation. Cyan translucent highlights overlay the original materials. Choose a lesson from the list, then select Play lesson. Drag with the left mouse button to rotate, right-drag to pan, and scroll to zoom. Click a mesh to identify it. Reset view returns to the lesson view.
+
+Playback speed ranges from 0.25× to 2×. At 1×, each step has a short preparation pause, a roughly 1.4–2.2 second movement, and a short review pause. Long threaded movements take longer. Pause and Resume continue from the current point. Speed affects the animated operation and camera. Sidereal tracking and indicator lights use independent clocks.
+
+In eyepiece lessons, Auto camera approaches the eyepiece, moves its live view to the right, and then turns toward the adjustment. Free view skips this sequence. Click the view or Enlarge view to enlarge it. Click the circular view or press Esc to close it.
+
+Motor side gives a view from behind and to the right of the polar scope. Latitude base shows the support and altitude adjusters from the other side. Axis guides toggles the alignment lines. The tube and counterweights move away from their assembled positions during handling lessons and Exploded view.
+
+MANUAL AND CHECK MODES
+Follow the highlighted step. Use Locate part to move closer. To turn an axis or knob, drag its outer edge horizontally or vertically in the direction you want it to move. The viewing angle and grab point determine the drag direction. Hold Shift for fine adjustment. If you grab the center of an axis, use the rim or the slider instead. Use the slider when a part is hidden or too small. For a two-state operation, click its current step. Confirm the operation before advancing. The side panel scrolls.
+
+Each lesson starts independently. Progress is saved only while the page remains open. Manual and Check modes validate each action against the tolerance shown for that step. Rough adjustments allow a wider range. Fine adjustment begins from the actual result of the previous step. If it is already in range, confirm it. Deliberate offsets in the demonstration show later adjustments and do not represent the required final setup.
+
+Alignment tolerances are simulation practice values. Lesson 7 gradually reduces polar-scope alignment error over three rounds. It measures the actual pixel distance between a fixed landmark and the reticle crosshair. Lesson 9 uses azimuth 0° and latitude 28.17°. Rough alignment allows ±0.6° on each axis and fine alignment allows ±0.04°. Lesson 12 reduces the bright-star defocus range from ±0.6 mm to ±0.04 mm. Lessons 14 and 15 begin with a manual slew within 3.5° of the target. Finder alignment permits ±0.55° per axis and primary-mirror alignment permits ±0.04° per axis. Recheck focus after changing eyepieces. These values apply only to the simulation.
+
+LESSON 2 — ASSEMBLE THE TRIPOD AND MOUNT
+Set the N marker toward true north. Spread, level, and stabilize the tripod. Seat the mount's circular base into the tripod head recess. Place the north locating pin between the two azimuth screws. Make room with the screws if the base does not seat. Support the equatorial head throughout installation.
+
+Loosen knob ② while keeping its tray on the shaft. Orient the tray's three forks toward the tripod legs. From below the tripod head, guide the central shaft upward through the center hole until its tip reaches the threaded hole under the equatorial head. Looking up from below, turn knob ① clockwise. The knob and shaft turn together and engage the mount base. The shaft shoulder presses the washer under the tripod head. If the threads do not engage or resistance feels unusual, back off and realign.
+
+Hold knob ① still. Turn knob ② clockwise from below. The nut travels independently up the lower shaft, lifting the metal tray until its three forks contact and spread the tripod legs. Check that all forks sit evenly against the legs, all feet touch the ground, and the head is secure before adding counterweights and the tube.
+
+For disassembly, stop tracking, power off, and remove the loads first. Loosen ② to release tray support. Support the head and loosen ①. Withdraw the assembly while supporting it. Lift the head before folding the tripod. The tray forks do not pull the steel legs inward on their own. In the default Central shaft view, drag the front edge of a handle right to tighten and left to loosen. After changing the view, follow the visible direction or use the slider. Exploded view separates the parts, so turn it off to inspect real contact.
+
+The simulation uses an estimated right-hand single-start thread with a 1.5 mm pitch. The teaching travel is 8 turns / 12 mm for ① and 14 turns / 21 mm for ②. The 29° initial and 32° maximum opening angles are model estimates measured from the tripod-leg direction relative to vertical. On the real mount, judge seating and stability. Do not force the real hardware to match simulated turns, angles, or travel.
+
+COUNTERWEIGHTS, DOVETAIL, AND BALANCE
+Thread the counterweight shaft into its seat while leaving room for the tapered locknut. Hold the shaft and tighten the nut against the mount seat by hand. Excessive force may loosen the thin upper seat. Remove the shaft stop, install and secure the larger counterweight, then the smaller one. Refit the stop before mounting the tube. For removal, take off the tube first and then the counterweights. Support the shaft, loosen the nut, and unscrew the shaft.
+
+Viewed from the T-handle toward the saddle, turn the right-hand main dovetail screw clockwise to clamp the dovetail plate. Check that the plate is fully seated before tightening the secondary lock.
+
+Looking toward the mount head from the polar-scope eyepiece end, move the RA clutch handle to the right to release it and the opposite way to lock it. Both RA and DEC worm housings show the two side hex screws, center adjustment screw, and two end screws from the reference photos. The DEC screws are partly hidden by the motor. They are shown for identification only. Backlash adjustment is outside this tutorial.
+
+For RA balance, lock DEC and support the counterweight shaft. Release RA and slowly bring the axis level. Keep a hand on the load at all times. Briefly reduce support to see which end drops, then return the axis to level and lock it before moving a counterweight. Move a counterweight outward when the tube end is heavy, inward when the counterweight end is heavy. Lock the counterweight before releasing RA to recheck. Continue until there is no obvious drop.
+
+For DEC balance, lock RA horizontally. Support the tube and carefully test its balance. Lock DEC, loosen both tube rings slightly, and slide the tube along its axis. Tighten both rings before testing again. Keep the dovetail main lock engaged throughout.
+
+In Manual or Check mode, select Test balance. The practice includes distinct tube and counterweight positions and may continue for another adjustment after a failed check. The example uses a 5.70 kg tube assembly, a 3 kg large counterweight, a 1.94 kg small counterweight, and a 247 mm equivalent tube lever arm. In the exercise, the small counterweight stays fixed and the large weight moves along the shaft. The demonstration deliberately overshoots on the second attempt. Support the load and observe the simulated counterweight end begin to drop, then bring it back level and make a smaller correction. The drop animation uses approximate inertia and gravity torque, limits the supported motion to 11°, and returns the assembly toward level. It does not calculate friction, cable pull, or real drop speed.
+
+POLAR-SCOPE ALIGNMENT
+On this modified mount, the silver reticle scale ring moves with the polar scope. DEC rotation does not block the view. The Light path opening control only reveals the optical path. For polar-scope alignment, center a distant fixed landmark, rotate RA by 180°, correct half the apparent offset with the three set screws, then recenter with the mount base. The three screws are 120° apart. The simulation combines the recentering into one step. Make small adjustments with an L-shaped hex key and retain slight tension. The dashed yellow ring marks the halfway target and the cyan dot marks the fixed landmark. Confirm the result by repeating the reversal on real equipment.
+
+The illustrated Northern Hemisphere reticle is inverted, with the small Polaris circle initially at six o'clock. Enter the local Polaris hour angle H in hours. Reticle clock position is (6 − H/2) mod 12, with zero representing 12 o'clock. The sample uses H = 2.96 h and latitude 28.17°, giving a 4.52 clock position. The club-provided Celestron reticle uses a 2000 reference epoch and an estimated historical polar distance of 0.736°. Precession moves Polaris closer to the north celestial pole in the current example. Lesson 9 shows a fixed Tianwentong app screenshot. Its yellow point is about 86% of the red circle's radius from the center. The phone image is an example only. Changing H rotates the simulated target and does not update a real sky chart. For real observing, check your location and time in the polar-scope simulator. The example mount changes altitude by about 1° per half turn. Pointing offsets use a tangent-plane approximation. The tutorial does not calculate a live ephemeris. Lessons 6–8 hide the tube and counterweights for visibility. Lesson 9 begins with the tube and both counterweights installed and both axes balanced.
+
+COLLIMATION, FOCUS, AND FINDER ALIGNMENT
+For Lesson 11, install the Cheshire collimation eyepiece and illuminate its 45° reflective face through the side window with a small flashlight. Look through the rear peephole and inspect the bright rings and the primary mirror's center mark. In Manual mode, click the flashlight or reflective face to switch on illumination, or use the slider. Three primary-mirror lock screws highlight and move together in the simulation. On the real telescope, adjust them alternately in small amounts.
+
+Lesson 12 uses a bright star at night. Defocus first, then use the large focusing knob for rough focus and the gold fine-focus wheel near the primary mirror for the smallest star image. Lesson 13 installs the finder scope and aligns it on a distant fixed tower light using the already-focused primary telescope. The example uses a 25 mm, 30× primary eyepiece without a reticle and a 6× finder with a wider view and crosshair. Inversion matches the example. Actual field rotation depends on installation and viewing direction.
+
+ONSTEP MOTOR-DRIVE SIMULATION
+Lesson 10 shows the connections for this particular modified unit. Viewed from the front, the bottom ports are DEC (XH2.54 4-pin), DC 5.5 × 2.1 mm, RA (XH2.54 4-pin), and RJ45. With power off, connect both axes and verify the controller's voltage, polarity, and current requirements. Use a power bank and USB-C PD trigger cable that support the required 12 V output. Connect the round DC plug first, then the USB-C plug to the power bank. The example shows both red indicator lights steady at startup. During tracking, POWER remains steady and STATUS flashes. The example flash interval is one second; actual timing depends on firmware. The client connection and tracking are simulated. The RJ45 port is shown for position only; its function and pinout are unspecified.
+
+The OnStep lesson does not connect to real hardware. The controller enclosure and motor brackets were rebuilt from reference photos and SolidWorks models. Plugs, fasteners, cable routing, power bank, worm-wheel counts (130/65), RA pulley radii (15/6.5 mm), and DEC pulley radii (16/6.5 mm) are illustrative. Do not use the illustration to wire equipment or configure a controller. Confirm motor order, power, microstepping, reduction, limits, and homing against the documentation for the actual controller board. Simulated sidereal tracking completes one rotation every 86,164.09 seconds. The short-term change is small, so observe the arcsecond readout. After testing, stop tracking and home the real mount according to the controller manual.
+
+MOON AND SATURN
+Lessons 14 and 15 assume that balance and polar alignment are complete. Stop tracking. Support both axes, release the clutches, manually slew toward the target area, and then relock the axes. The physical pointing may no longer match OnStep's coordinates. Continue visually with the finder and a low-power eyepiece. Before using GoTo again, restore the correct home position or synchronize.
+
+The Moon is represented at about 0.52° apparent diameter during the rough slew. Saturn is shown as a bright point. Labels identify each target. The side panel reports the live angular distance between the telescope axis and the target. After manually slewing nearby, lock the axes and use the finder for fine adjustment. Center the Moon with a 32 mm eyepiece at about 23.4×, then use a 10 mm eyepiece at 75× to examine the full disk. With a 50° apparent field, the true field is about 0.67°, wide enough for a 0.52° Moon.
+
+Center Saturn with a 25 mm eyepiece at 30×, then use a 6 mm eyepiece at 125× to recognize the rings. The object in the 6× finder is approximately a point; the inset helps identify it. Add a 3× Barlow lens with the 6 mm eyepiece for a theoretical 375× and a 0.4 mm exit pupil. Recheck focus after changing eyepieces. The automatic demonstration stays focused; manual users can adjust focus. Higher magnification reduces field of view and brightness. Seeing or resolution may limit detail. The example uses a 50° apparent field and estimates true field as apparent field divided by magnification. At the field center, the Moon is modeled as 0.52° and Saturn's disk as about 18 arcseconds. The ring projection follows the example's inclination. The lower-right 6× inset is for recognizing the rings. Target orientation, background stars, and image sharpness are illustrative and do not represent current conditions.
+
+MODEL SCOPE, SOURCES, AND SAFETY
+The observing platform, curved curb, azimuth ring, grassy slope, gravel, rocks, and vegetation use 3D meshes. Distant mountains and the sky share one panorama. Sky tint, lighting, and illustrative stars can change. Do not use the background to identify constellations.
+
+The model was based on the supplied revision notes, 14 supplemental photographs, original photographs, and product images, with the following references. Hardware kits differ in brackets, housings, and hole positions. The photographed unit takes priority. The product-page manual adjustments were replaced with the two observed motors and belt drives. No separate measured dimension sheet was provided. Aperture, focal length, and 1.75-inch steel legs follow stated specifications. Other replaceable dimensions and settings are estimates, including 182 mm tube diameter, 920 mm tripod-head height, 325 mm counterweight shaft, housings, hole positions, optical distances, travel, and adjustment sensitivity.
+
+This is an instructional assembly model. Internal worm gears, apertures, covers, some locking actions, mechanical interference, threads, and wiring are simplified. The two counterweights can be installed separately. The balance lesson moves the large weight. Tripod legs and primary-mirror locks move together. Some accessory steps are described in text. Some parts are displayed for identification only. The model is not a manufacturing drawing, collision test, or precision optical inspection.
+
+**Never point any telescope tube at the Sun.** For daytime calibration, use a distant fixed landmark facing away from the Sun. Support the load before adjusting the mount. Release only the axis being adjusted. Never connect or disconnect motors while powered.
+
+REFERENCES
+TERRANS INDUSTRY — Sky-Watcher EQ3D OnStep kit, side view and timing-belt installation: https://www.terransindustry.com/products/skywatcher-eq3?variant=42521248596161
+Astro Telescopios — Sky-Watcher NEQ3-2, latitude base and rear view: https://astrotelescopios.com/en-us/products/montura-ecuatorial-sky-watcher-neq3-2
+EQ3D OnStep kit installation details, motor brackets and pulley alignment: https://petvideoverifysupplies.com/new-onstep-sky-watcher-eq3d-equatorial-mount-onstep-goto-v4-lite-v4-pro-upgrade-kit-tracking-guide-photography-ascom/
+Sky-Watcher EQ3-2 manual, pages 6 and 11: https://inter-static.skywatcher.com/upfiles/en_download_caty01316546576.pdf
+Sky-Watcher polar-scope alignment instructions, page 37: https://inter-static.skywatcher.com/downloads/7511376e62cf64c9ddeec72a38d9775da797e68e.pdf
+OnStep tracking setup: https://onstep.groups.io/g/main/wiki/30069
+Sky & Telescope collimation tools: https://skyandtelescope.org/astronomy-resources/collimation-tools/
+Poly Haven, Champagne Castle 1 panorama, CC0: https://polyhaven.com/a/champagne_castle_1
+First-quarter Moon image and phase notes, NASA Scientific Visualization Studio / Ernie Wright, LRO data: https://svs.gsfc.nasa.gov/5587/
+Saturn ring viewing angle, NASA Science: https://science.nasa.gov/asset/hubble/saturns-rings-viewed-from-earth/
+Barlow lens magnification, Celestron: https://www.celestron.com/pages/how-to-choose-the-right-telescope-accessories
+Tianwentong polar-scope simulator and precession reference: https://tianmu.org.cn/tianmu/pages/tools/polar-alignment.html
+The polar-scope screenshot was provided by the club. The image retains its capture location and sample time. Three.js license: third-party/Three-LICENSE.txt.
